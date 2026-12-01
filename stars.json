@@ -1,15 +1,15 @@
 [
   {
     "full_name": "taniarascia/takenote",
-    "stargazers_count": 7122,
-    "open_issues_count": 81,
-    "forks_count": 1306
+    "stargazers_count": 7121,
+    "open_issues_count": 83,
+    "forks_count": 1307
   },
   {
     "full_name": "krishnadey30/LeetCode-Questions-CompanyWise",
-    "stargazers_count": 20321,
+    "stargazers_count": 20322,
     "open_issues_count": 20,
-    "forks_count": 5599
+    "forks_count": 5597
   },
   {
     "full_name": "AltCamp/altcampv1-backend",
@@ -26,18 +26,18 @@
   {
     "full_name": "firstcontributions/firstcontributions.github.io",
     "stargazers_count": 474,
-    "open_issues_count": 106,
+    "open_issues_count": 108,
     "forks_count": 770
   },
   {
     "full_name": "smartcontractkit/full-blockchain-solidity-course-js",
-    "stargazers_count": 14042,
+    "stargazers_count": 14043,
     "open_issues_count": 105,
     "forks_count": 3245
   },
   {
     "full_name": "scaffold-eth/scaffold-eth",
-    "stargazers_count": 9030,
+    "stargazers_count": 9027,
     "open_issues_count": 2,
     "forks_count": 3366
   },
@@ -67,57 +67,57 @@
   },
   {
     "full_name": "ryanmcdermott/clean-code-javascript",
-    "stargazers_count": 94685,
+    "stargazers_count": 94681,
     "open_issues_count": 125,
-    "forks_count": 12490
+    "forks_count": 12484
   },
   {
     "full_name": "alvarotrigo/fullPage.js",
-    "stargazers_count": 35349,
-    "open_issues_count": 136,
-    "forks_count": 7047
+    "stargazers_count": 35343,
+    "open_issues_count": 137,
+    "forks_count": 7045
   },
   {
     "full_name": "thedaviddias/Front-End-Checklist",
-    "stargazers_count": 74832,
-    "open_issues_count": 25,
-    "forks_count": 6774
+    "stargazers_count": 74902,
+    "open_issues_count": 24,
+    "forks_count": 6773
   },
   {
     "full_name": "goldbergyoni/nodebestpractices",
-    "stargazers_count": 105775,
+    "stargazers_count": 105790,
     "open_issues_count": 139,
-    "forks_count": 10716
+    "forks_count": 10710
   },
   {
     "full_name": "h5bp/html5-boilerplate",
-    "stargazers_count": 57706,
-    "open_issues_count": 14,
-    "forks_count": 12220
+    "stargazers_count": 57712,
+    "open_issues_count": 18,
+    "forks_count": 12216
   },
   {
     "full_name": "storybookjs/storybook",
-    "stargazers_count": 91741,
-    "open_issues_count": 1886,
+    "stargazers_count": 91836,
+    "open_issues_count": 1898,
     "forks_count": 10598
   },
   {
     "full_name": "airbnb/javascript",
-    "stargazers_count": 148014,
+    "stargazers_count": 148018,
     "open_issues_count": 170,
-    "forks_count": 26481
+    "forks_count": 26462
   },
   {
     "full_name": "getify/You-Dont-Know-JS",
-    "stargazers_count": 184842,
+    "stargazers_count": 184853,
     "open_issues_count": 2,
-    "forks_count": 33297
+    "forks_count": 33290
   },
   {
     "full_name": "realworld-apps/realworld",
-    "stargazers_count": 84416,
+    "stargazers_count": 84422,
     "open_issues_count": 27,
-    "forks_count": 7681
+    "forks_count": 7679
   },
   {
     "full_name": "CleverProgrammer/cleverprogrammer_stuff",
@@ -129,7 +129,7 @@
     "full_name": "Asabeneh/30-Days-Of-React",
     "stargazers_count": 27534,
     "open_issues_count": 216,
-    "forks_count": 7649
+    "forks_count": 7653
   },
   {
     "full_name": "arghyadeep99/Stegalysis",
@@ -141,6 +141,6 @@
     "full_name": "mikesprague/udacity-nanodegrees",
     "stargazers_count": 6233,
     "open_issues_count": 0,
-    "forks_count": 2150
+    "forks_count": 2148
   }
 ]
